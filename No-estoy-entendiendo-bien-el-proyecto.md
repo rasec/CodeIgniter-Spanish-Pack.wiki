@@ -1,0 +1,1 @@
+Están desarrollando un nuevo lenguaje php que las funciones sean escritas en español?
